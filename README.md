@@ -1,1 +1,1 @@
-[github/page](alifuatbasgilanadolulisesi.github.io)
+[github/page](https://alifuatbasgilanadolulisesi.github.io)
